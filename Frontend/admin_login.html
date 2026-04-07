@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CleanWaste — Admin Login</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="auth-page">
+    <div class="auth-card">
+
+      <!-- Brand -->
+      <div class="brand">
+        <div class="logo-icon" style="background:linear-gradient(135deg,#1565c0,#1d6fa4);">🛡️</div>
+        <h1 style="color:#1565c0;">Admin Portal</h1>
+        <p>CleanWaste Management System</p>
+      </div>
+
+      <!-- Alert -->
+      <div class="alert" id="auth-alert"></div>
+
+      <div class="form-group">
+        <label for="admin-username">Admin Username</label>
+        <input type="text" id="admin-username" placeholder="Enter admin username" />
+      </div>
+      <div class="form-group">
+        <label for="admin-password">Password</label>
+        <input type="password" id="admin-password" placeholder="Enter admin password" />
+      </div>
+      <button class="btn btn-full" id="admin-login-btn"
+        style="background:linear-gradient(135deg,#1565c0,#1d6fa4);color:#fff;box-shadow:0 4px 14px rgba(21,101,192,.3);">
+        Admin Login →
+      </button>
+
+      <div class="auth-footer" style="margin-top:20px;">
+        <a href="index.html">← Back to Resident Login</a>
+      </div>
+
+      <p style="text-align:center;font-size:.75rem;color:var(--text-muted);margin-top:16px;">
+        Default credentials: <strong>admin</strong> / <strong>admin123</strong>
+      </p>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

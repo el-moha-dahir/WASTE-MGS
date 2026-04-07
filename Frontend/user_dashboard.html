@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CleanWaste — My Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="page-wrapper">
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a class="brand" href="#">
+        <div class="logo-icon">♻️</div>
+        <span>CleanWaste</span>
+      </a>
+      <div class="navbar-right">
+        <span class="welcome-text">Hello, <strong id="welcome-name">…</strong></span>
+        <button class="btn btn-outline btn-sm" id="logout-btn">Log Out</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main content -->
+  <main class="dashboard-main">
+    <div class="container">
+
+      <div class="dashboard-header">
+        <h2>My Waste Reports</h2>
+        <p>Submit a new issue or track your existing reports below.</p>
+      </div>
+
+      <!-- Submit form -->
+      <div class="card-section" style="margin-bottom:28px;">
+        <div class="card-section-header">
+          <span>📝</span>
+          <h3>Submit a New Report</h3>
+        </div>
+        <div class="card-section-body">
+          <div class="alert" id="submit-alert"></div>
+          <div class="form-group">
+            <label for="report-desc">Describe the Issue</label>
+            <textarea id="report-desc"
+              placeholder="e.g. Overflowing bin near the market on Haile Selassie Road — needs urgent collection."></textarea>
+          </div>
+          <button class="btn btn-primary" id="submit-btn">Submit Report 🗑️</button>
+        </div>
+      </div>
+
+      <!-- Reports list -->
+      <div class="card-section">
+        <div class="card-section-header">
+          <span>📋</span>
+          <h3>My Submitted Reports</h3>
+        </div>
+        <div class="card-section-body">
+          <div id="reports-list">
+            <div class="empty-state">
+              <div class="empty-icon">⏳</div>
+              <p>Loading your reports…</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

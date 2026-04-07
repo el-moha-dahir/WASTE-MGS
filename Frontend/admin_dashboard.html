@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CleanWaste — Admin Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="page-wrapper">
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="navbar-inner">
+      <a class="brand" href="#">
+        <div class="logo-icon" style="background:linear-gradient(135deg,#1565c0,#1d6fa4);">🛡️</div>
+        <span>Admin Dashboard</span>
+      </a>
+      <div class="navbar-right">
+        <span class="welcome-text">Logged in as <strong id="admin-name">…</strong></span>
+        <button class="btn btn-outline btn-sm" id="admin-logout-btn">Log Out</button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main content -->
+  <main class="dashboard-main">
+    <div class="container">
+
+      <div class="dashboard-header">
+        <h2>All Resident Reports</h2>
+        <p>Review and update the status of waste reports submitted by residents.</p>
+      </div>
+
+      <!-- Stats bar -->
+      <div class="stats-bar">
+        <div class="stat-card">
+          <div class="stat-value" id="stat-total">—</div>
+          <div class="stat-label">Total Reports</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value" id="stat-pending" style="color:var(--yellow)">—</div>
+          <div class="stat-label">Pending</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-value" id="stat-resolved">—</div>
+          <div class="stat-label">Resolved</div>
+        </div>
+      </div>
+
+      <!-- Reports list -->
+      <div class="card-section">
+        <div class="card-section-header">
+          <span>📋</span>
+          <h3>Reports</h3>
+        </div>
+        <div class="card-section-body">
+          <div id="admin-reports-list">
+            <div class="empty-state">
+              <div class="empty-icon">⏳</div>
+              <p>Loading reports…</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
